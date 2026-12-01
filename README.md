@@ -85,6 +85,7 @@ Parley abre su propia ventana, con perfil propio. **Detener Parley** lo apaga.
 
 ```sh
 sudo apt update
+sudo apt upgrade
 sudo apt install python3 unzip
 ```
 
