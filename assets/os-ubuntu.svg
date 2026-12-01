@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Ubuntu / Debian">
+  <defs>
+    <linearGradient id="bg-ubu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#26221b"/>
+      <stop offset="100%" stop-color="#1a1712"/>
+    </linearGradient>
+    <radialGradient id="glow-ubu" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#e95420" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#e95420" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring-ubu" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8a5b"/>
+      <stop offset="100%" stop-color="#e95420"/>
+    </linearGradient>
+    <mask id="ubu-ring-mask">
+      <rect x="0" y="0" width="64" height="64" fill="#fff"/>
+      <!-- Radial gaps between the 3 nodes (at 0°, 120°, 240°) -->
+      <line x1="32" y1="32" x2="54" y2="32" stroke="#000" stroke-width="3"/>
+      <line x1="32" y1="32" x2="21" y2="51.05" stroke="#000" stroke-width="3"/>
+      <line x1="32" y1="32" x2="21" y2="12.95" stroke="#000" stroke-width="3"/>
+      <!-- Knockout halos around the 3 nodes -->
+      <circle cx="17.5" cy="32" r="6.3" fill="#000"/>
+      <circle cx="39.25" cy="19.44" r="6.3" fill="#000"/>
+      <circle cx="39.25" cy="44.56" r="6.3" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg-ubu)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#glow-ubu)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" fill="none" stroke="#e95420" stroke-opacity="0.42" stroke-width="1.5"/>
+
+  <!-- Circle of Friends geometric mark centered at (32, 32) -->
+  <circle cx="32" cy="32" r="14.5" fill="none" stroke="url(#ring-ubu)" stroke-width="4.8" mask="url(#ubu-ring-mask)"/>
+  <circle cx="17.5" cy="32" r="4.2" fill="url(#ring-ubu)"/>
+  <circle cx="39.25" cy="19.44" r="4.2" fill="url(#ring-ubu)"/>
+  <circle cx="39.25" cy="44.56" r="4.2" fill="url(#ring-ubu)"/>
+</svg>
